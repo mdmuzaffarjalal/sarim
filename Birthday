@@ -1,0 +1,139 @@
+from pathlib import Path
+
+html = r'''<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909">
+<title>Happy Birthday, Sarim Rahmani ✨</title>
+<style>
+:root{--bg:#080808;--panel:#11100d;--gold:#d6b15e;--gold2:#f4dfa0;--muted:#b9b1a0;--white:#fffaf0}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 50% -15%,#3a2b12 0%,#100e0a 35%,var(--bg) 70%);color:var(--white);font-family:Georgia,'Times New Roman',serif;line-height:1.65}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.12;background-image:radial-gradient(#e7c878 0.7px,transparent .7px);background-size:34px 34px}
+a{color:inherit}.wrap{width:min(1080px,92%);margin:auto;position:relative}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid #b8914438;font-family:Arial,sans-serif}
+.brand{letter-spacing:.22em;color:var(--gold);font-size:.75rem;font-weight:bold}
+nav a{font-size:.78rem;text-decoration:none;color:#ddd2b8;margin-left:18px}
+.hero{min-height:82vh;display:grid;place-items:center;text-align:center;padding:85px 12px 70px;position:relative}
+.eyebrow{color:var(--gold);letter-spacing:.35em;text-transform:uppercase;font: bold .7rem Arial,sans-serif}
+h1{font-size:clamp(3rem,9vw,7rem);line-height:.98;margin:22px 0 18px;font-weight:normal;letter-spacing:-.045em}
+h1 span{display:block;color:var(--gold2);font-style:italic}
+.hero p{max-width:610px;margin:0 auto;color:var(--muted);font-size:1.08rem}
+.rule{width:90px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:30px auto}
+.btn{border:1px solid var(--gold);background:linear-gradient(135deg,#d9b968,#9a742e);color:#100d07;padding:13px 22px;border-radius:2px;font-weight:bold;letter-spacing:.08em;text-transform:uppercase;font: bold .72rem Arial,sans-serif;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.ghost{background:transparent;color:var(--gold2)}
+section{padding:68px 0}
+.section-head{text-align:center;margin-bottom:32px}
+h2{font-size:clamp(2rem,5vw,3.5rem);font-weight:normal;margin:8px 0;color:var(--gold2)}
+.sub{color:var(--muted);font-size:.96rem}
+.letter{max-width:780px;margin:auto;padding:clamp(24px,5vw,48px);border:1px solid #b891444a;background:linear-gradient(145deg,#17140e,#0e0d0b);box-shadow:0 20px 70px #0008}
+.letter p{color:#e6dece;font-size:1.08rem}.signature{color:var(--gold2);font-style:italic;font-size:1.4rem;margin-top:26px}
+.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.quote{border:1px solid #b8914438;background:#100f0c;padding:25px 22px;min-height:155px;display:flex;align-items:center;text-align:center;color:#e9dfc9;font-size:1.08rem}
+.quote:before{content:"“";color:var(--gold);font-size:2rem;line-height:0;margin-right:7px}
+.gallery-box{border:1px dashed #b8914477;background:#100f0c;padding:25px;text-align:center}
+.gallery-controls{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:15px 0 22px}
+input[type=file]{display:none}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:13px;text-align:left}
+.photo{position:relative;border:1px solid #b8914466;background:#090909;overflow:hidden}
+.photo img{width:100%;height:220px;object-fit:cover;display:block}
+.photo button{position:absolute;top:8px;right:8px;border:1px solid #fff8;background:#090909d9;color:white;border-radius:50%;width:32px;height:32px;cursor:pointer}
+.empty{color:#a99e88;font: .9rem Arial,sans-serif;padding:20px}
+.wish{max-width:800px;text-align:center;margin:auto;padding:40px 24px;background:radial-gradient(ellipse,#2b2110,#0b0a08 72%);border:1px solid #b891444a}
+.wish p{font-size:1.18rem;color:#e9dfc9}
+footer{text-align:center;padding:35px 0 45px;border-top:1px solid #b8914438;color:#9f957f;font: .75rem Arial,sans-serif;letter-spacing:.08em}
+.gold{color:var(--gold)}
+@media(max-width:700px){nav{align-items:flex-start;gap:12px;flex-direction:column}nav a{margin:0 14px 0 0}.quote-grid{grid-template-columns:1fr}.hero{min-height:75vh}section{padding:52px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><div class="brand">A GOLDEN CELEBRATION</div><div><a href="#letter">LETTER</a><a href="#quotes">WORDS</a><a href="#memories">MEMORIES</a></div></nav>
+
+<header class="hero">
+  <div>
+    <div class="eyebrow">A special day • A legendary friend</div>
+    <h1>Happy Birthday,<span>Sarim Rahmani</span></h1>
+    <div class="rule"></div>
+    <p>Today is all about celebrating you — your laughter, your madness, your kindness, and every unforgettable memory that makes our friendship special.</p>
+    <div style="margin-top:32px"><a class="btn" href="#letter">Open your birthday message</a></div>
+  </div>
+</header>
+
+<section id="letter">
+  <div class="section-head"><div class="eyebrow">From your best friend</div><h2>A little note for you</h2><div class="sub">Some friendships deserve more than an ordinary wish.</div></div>
+  <div class="letter">
+    <p>Dear Sarim,</p>
+    <p>Happy Birthday, brother! Life becomes a lot more interesting when you have a friend like you beside you. From random jokes and silly conversations to the moments when words aren't even needed, every memory with you has its own place in my heart.</p>
+    <p>You're not just a friend — you're family by choice. I hope this new year of your life brings you genuine happiness, good health, success, peace, and opportunities bigger than your dreams. May you keep smiling, keep growing, and keep being the wonderfully crazy person you are.</p>
+    <p>And remember: no matter how busy life gets or how far our paths take us, the respect, memories, and brotherhood will always remain. Here's to more adventures, more laughter, and countless stories still waiting to happen.</p>
+    <p class="signature">With respect, love & brotherhood ✨</p>
+  </div>
+</section>
+
+<section id="quotes">
+  <div class="section-head"><div class="eyebrow">A few words, many feelings</div><h2>For a friend like you</h2><div class="sub">A little emotional, a little funny, and completely genuine.</div></div>
+  <div class="quote-grid">
+    <div class="quote">A best friend is one of life's greatest blessings — and I'm lucky to have you.</div>
+    <div class="quote">You're proof that family isn't always decided by blood; sometimes it's decided by friendship.</div>
+    <div class="quote">Stay the same legendary troublemaker. The world already has enough boring people.</div>
+    <div class="quote">May your dreams be bigger than your fears and your success louder than every doubt.</div>
+    <div class="quote">Some memories fade, but the ones made with a true friend become part of who we are.</div>
+    <div class="quote">Birthday calories don't count today. Enjoy your day like a king, Sarim!</div>
+  </div>
+</section>
+
+<section id="memories">
+  <div class="section-head"><div class="eyebrow">Our moments</div><h2>Memory lane</h2><div class="sub">Add your favourite photos together. You can remove them whenever you like.</div></div>
+  <div class="gallery-box">
+    <div class="gallery-controls">
+      <label class="btn" for="photoInput">＋ Add photos</label>
+      <button class="btn ghost" id="clearBtn" type="button">Remove all photos</button>
+    </div>
+    <input id="photoInput" type="file" accept="image/*" multiple>
+    <div id="gallery" class="gallery"><div class="empty" style="grid-column:1/-1">Your photo memories will appear here after you add them.</div></div>
+    <p class="sub" style="font-size:.78rem;margin:18px 0 0">Photos selected here are shown on this device for this visit. To publish photos for everyone, add the image files to your website folder and link them in the HTML.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wish">
+    <div class="eyebrow">The birthday wish</div>
+    <h2>Keep shining, Sarim.</h2>
+    <p>May this year be filled with unforgettable moments, loyal people, answered prayers, exciting beginnings, and the kind of happiness that stays. You deserve every good thing coming your way.</p>
+    <div class="rule"></div>
+    <div class="gold" style="letter-spacing:.2em">HAPPY BIRTHDAY, BROTHER ♛</div>
+  </div>
+</section>
+<footer>MADE WITH FRIENDSHIP, RESPECT & A LITTLE GOLD ✦ FOR SARIM RAHMANI</footer>
+</div>
+<script>
+const input=document.getElementById('photoInput');
+const gallery=document.getElementById('gallery');
+const clearBtn=document.getElementById('clearBtn');
+let photoUrls=[];
+function renderEmpty(){gallery.innerHTML='<div class="empty" style="grid-column:1/-1">No photos right now — just the birthday wishes and quotes. ✨</div>'}
+input.addEventListener('change',()=>{
+  [...input.files].forEach(file=>{
+    if(!file.type.startsWith('image/')) return;
+    const url=URL.createObjectURL(file); photoUrls.push(url);
+    const card=document.createElement('div'); card.className='photo';
+    const img=document.createElement('img'); img.src=url; img.alt='Friendship memory';
+    const remove=document.createElement('button'); remove.type='button'; remove.textContent='×'; remove.setAttribute('aria-label','Remove photo');
+    remove.addEventListener('click',()=>{URL.revokeObjectURL(url);photoUrls=photoUrls.filter(x=>x!==url);card.remove();if(!gallery.querySelector('.photo'))renderEmpty()});
+    card.append(img,remove);gallery.append(card);
+  });
+  input.value='';
+});
+clearBtn.addEventListener('click',()=>{photoUrls.forEach(URL.revokeObjectURL);photoUrls=[];renderEmpty()});
+</script>
+</body>
+</html>
+'''
+path = Path("/mnt/data/index.html")
+path.write_text(html, encoding="utf-8")
+print(f"Created {path} ({path.stat().st_size} bytes)")
+
